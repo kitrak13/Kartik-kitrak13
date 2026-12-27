@@ -12,5 +12,5 @@ CSE undergraduate at **MNIT Jaipur** (Batch of 2030)
 - [CodeChef](https://www.codechef.com/users/kitrakk_13)
 
 
-
+## 
 📫 kartik.sharma.krt@gmail.com
